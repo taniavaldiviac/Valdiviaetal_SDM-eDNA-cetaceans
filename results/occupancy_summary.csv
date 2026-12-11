@@ -1,0 +1,4 @@
+"species","stations_detected","p_per_PCR_replicate","theta_per_sample","depth_effect_on_theta","mean_station_detectability","naive_occupancy","corrected_occupancy","est_stations_with_eDNA","AIC_theta_const","AIC_theta_depth"
+"Pacific white-sided dolphin",10,"0.28 (0.16-0.45)","0.76 (0.32-0.95)","retained",0.53,0.23,0.34,14.6,101.32,94.64
+"Humpback whale",8,"0.52 (0.34-0.69)","0.43 (0.18-0.72)","not supported",0.6,0.19,0.29,12.3,102.84,103.53
+"Risso's dolphin",6,"0.32 (0.15-0.54)","0.44 (0.09-0.86)","not supported",0.52,0.14,0.26,11.4,84.4,86.27

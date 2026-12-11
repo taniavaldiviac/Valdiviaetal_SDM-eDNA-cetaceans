@@ -1,0 +1,5 @@
+"criterion","pwsd_n","pwsd_cvAUC","mn_n","mn_cvAUC","gg_n","gg_cvAUC","any_focal_stations"
+"≥ 1 read (main text)",10,0.9,8,0.78,6,0.6,18
+"≥ 2 reads",10,0.89,8,0.79,6,0.62,18
+"≥ 10 reads",10,0.89,8,0.78,6,0.62,18
+"≥ 2 positive PCR replicates",4,NA,7,0.76,1,NA,11

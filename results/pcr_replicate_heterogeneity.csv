@@ -1,0 +1,16 @@
+"comparison","group","positive","of","statistic","p_value","samples_with_two_dilutions"
+"run","306",17,27,6.08,0.054,NA
+"run","307",8,27,6.08,0.054,NA
+"run","308",16,27,6.08,0.054,NA
+"run, Lagenorhynchus obliquidens","306",7,11,NA,NA,NA
+"run, Lagenorhynchus obliquidens","307",2,11,NA,NA,NA
+"run, Lagenorhynchus obliquidens","308",6,11,NA,NA,NA
+"run, Megaptera novaeangliae","306",7,9,NA,NA,NA
+"run, Megaptera novaeangliae","307",4,9,NA,NA,NA
+"run, Megaptera novaeangliae","308",5,9,NA,NA,NA
+"run, Grampus griseus","306",3,7,NA,NA,NA
+"run, Grampus griseus","307",2,7,NA,NA,NA
+"run, Grampus griseus","308",5,7,NA,NA,NA
+"dilution","d1 only",0,7,NA,0.031,12
+"dilution","d5 only",6,7,NA,0.031,12
+"dilution","both",1,7,NA,0.031,12

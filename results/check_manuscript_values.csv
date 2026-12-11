@@ -1,0 +1,60 @@
+"item","observed","reported","passed"
+"Stations with detection: PWSD, humpback, Risso's","10; 8; 6","10; 8; 6",TRUE
+"Stations with any focal species / none","18; 25","18; 25",TRUE
+"Taxa detected","9","9",TRUE
+"Table 1 stations per taxon (PWSD, humpback, Risso's, NRWD, Dall's, killer whale, fin, Baird's, harbor porpoise)","10; 8; 6; 4; 3; 2; 1; 1; 1","10; 8; 6; 4; 3; 2; 1; 1; 1",TRUE
+"Northern right whale dolphin: stations offshore of 200 m, stations shared with PWSD","4; 3","4; 3",TRUE
+"Risso's dolphin stations shared with PWSD","5","5",TRUE
+"Stations over the shelf (< 200 m): Dall's porpoise, killer whale, harbor porpoise","3; 2; 1","3; 2; 1",TRUE
+"Stations offshore of 200 m: fin whale, Baird's beaked whale","1; 1","1; 1",TRUE
+"Table S5 surface only / 50 m only / both (PWSD)","9; 1; 0","9; 1; 0",TRUE
+"Table S5 surface only / 50 m only / both (humpback)","2; 5; 1","2; 5; 1",TRUE
+"Table S5 mean proportion of PCR replicates positive","0.38; 0.57; 0.43","0.38; 0.57; 0.43",TRUE
+"Table S5 positive samples with one positive replicate","6; 2; 5","6; 2; 5",TRUE
+"Table S6 detections with >= 2 positive PCR replicates","4; 7; 1","4; 7; 1",TRUE
+"Table 2 p values (PWSD dist_shore, lon; humpback bathy, SST; Risso's lon, slope)","0.009; 0.046; 0.003; 0.026; 0.038; 0.053","0.009; 0.046; 0.003; 0.026; 0.038; 0.053",TRUE
+"Deviance explained (%)","50.6; 29.2; 22.9","50.6; 29.2; 22.9",TRUE
+"Table S3a: 30 candidate models per species","30; 30; 30","30; 30; 30",TRUE
+"Table S3a: AIC of best model (PWSD, humpback, Risso's)","29.1; 35.45; 32.73","29.1; 35.45; 32.73",TRUE
+"Relative importance: PWSD dist_shore, lon, SST","0.7; 0.63; 0.32","0.7; 0.63; 0.32",TRUE
+"Relative importance: humpback bathy, SST","0.8; 0.8","0.8; 0.8",TRUE
+"Relative importance: Risso's slope, dist_shore, lon","0.57; 0.46; 0.44","0.57; 0.46; 0.44",TRUE
+"Table 3 nested CV AUC","0.85; 0.63; 0.57","0.85; 0.63; 0.57",TRUE
+"Table 3 nested TSS","0.55; 0.19; 0.09","0.55; 0.19; 0.09",TRUE
+"Table 3 nested sensitivity","0.7; 0.5; 0.33","0.7; 0.5; 0.33",TRUE
+"Table 3 nested specificity","0.85; 0.74; 0.76","0.85; 0.74; 0.76",TRUE
+"Nested Brier (humpback, Risso's)","0.17; 0.15","0.17; 0.15",TRUE
+"Nested permutation p values","0.01; 0.08; 0.3","0.01; 0.08; 0.3",TRUE
+"Nested permutation null: median AUC, min and max across species (Figure S2 caption)","0.42; 0.47","0.42; 0.47",TRUE
+"Nested permutation null: 95th percentile of AUC, min and max","0.65; 0.73","0.65; 0.73",TRUE
+"Humpback: % of nested training sets selecting bathy + SST","41","41",TRUE
+"% of nested training sets selecting the best model: PWSD (lon + dist_shore), Risso's (lon + slope) (Table S8; Discussion)","28; 27","28; 27",TRUE
+"Table S8 AUC with fixed predictors","0.9; 0.78; 0.63","0.9; 0.78; 0.63",TRUE
+"Table S8 permutation p values, fixed predictors","0.005; 0.015; 0.14","0.005; 0.015; 0.14",TRUE
+"Table S9 literature model AUC","0.81; 0.78; 0.51","0.81; 0.78; 0.51",TRUE
+"Table S9 literature model p","0.005; 0.01; 0.265","0.005; 0.01; 0.265",TRUE
+"Thinning: median nested AUC with 8, 6, 4 detections","0.77; 0.74; 0.65","0.77; 0.74; 0.65",TRUE
+"Thinning: data sets above null 95th percentile (of 10)","8; 7; 5","8; 7; 5",TRUE
+"Thinning: null 95th percentile with 8, 6, 4","0.68; 0.69; 0.65","0.68; 0.69; 0.65",TRUE
+"Humpback and Risso's below every thinned set with as many detections","1; 1","1; 1",TRUE
+"Corrected occupancy","0.34; 0.29; 0.26","0.34; 0.29; 0.26",TRUE
+"Expected stations holding eDNA","14.6; 12.3; 11.4","14.6; 12.3; 11.4",TRUE
+"Figure S6 station detectability p*","0.53; 0.62; 0.51","0.53; 0.62; 0.51",TRUE
+"Figure S6 p* 95% limits (lower; upper per species)","0.25; 0.74; 0.29; 0.87; 0.13; 0.84","0.25; 0.74; 0.29; 0.87; 0.13; 0.84",TRUE
+"Figure S6 PCR-replicate p, PWSD","0.28","0.28",TRUE
+"Figure S6 theta surface / 50 m, PWSD","0.76; 0.16","0.76; 0.16",TRUE
+"Figure S6 theta 95% limits, PWSD (surface; 50 m)","0.32; 0.96; 0.03; 0.54","0.32; 0.96; 0.03; 0.54",TRUE
+"Depth effect on theta, PWSD (delta AIC)","6.7","6.7",TRUE
+"Penalty sensitivity, PWSD depth effect delta AIC (SD 1.5, 2.5, 5)","5.5; 6.7; 7.4","5.5; 6.7; 7.4",TRUE
+"Penalty sensitivity, corrected occupancy range (SD 1.5-5)","1; 1; 1","1; 1; 1",TRUE
+"Spearman rho occupancy vs GAM >= 0.99 (all penalties)","1","1",TRUE
+"Moran's I of GAM residuals, min and max","-0.13; -0.03","-0.13; -0.03",TRUE
+"Moran's I permutation p, minimum across species","0.56","0.56",TRUE
+"Nearest-neighbour station distance km: min, median, max","7; 12; 36","7; 12; 36",TRUE
+"Concurvity (observed) of distance to shore and longitude, Pacific white-sided dolphin","0.55; 0.47","0.55; 0.47",TRUE
+"Positive replicates per run 306, 307, 308 (of 27 positive extract x species)","17; 8; 16","17; 8; 16",TRUE
+"Positive extract x species combinations","27","27",TRUE
+"Cochran's Q permutation p, runs","0.05","0.05",TRUE
+"Two-dilution samples: detections in d1 only, d5 only, both; samples","0; 6; 1; 12","0; 6; 1; 12",TRUE
+"Sign test p, dilutions","0.03","0.03",TRUE
+"Intake carry-over permutation p >= 0.14 for all species","1","1",TRUE

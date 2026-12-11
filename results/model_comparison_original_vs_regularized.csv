@@ -1,0 +1,13 @@
+"species","specification","term","edf","chi_sq","p_value","r2_adj","dev_explained","AIC"
+"Pacific white-sided dolphin","original (bs = 'ts', default k)","s(dist_shore)",0.92,6.03,0.00948308,0.477,50.6,29.1
+"Pacific white-sided dolphin","original (bs = 'ts', default k)","s(lon)",0.81,3.17,0.0463385,0.477,50.6,29.1
+"Pacific white-sided dolphin","regularized (k = 4, select = TRUE)","s(dist_shore)",1.48,5.69,0.0243456,0.528,55.4,28.26
+"Pacific white-sided dolphin","regularized (k = 4, select = TRUE)","s(lon)",0.76,2.46,0.0724568,0.528,55.4,28.26
+"Humpback whale","original (bs = 'ts', default k)","s(bathy)",0.94,7.54,0.00309755,0.285,29.2,35.45
+"Humpback whale","original (bs = 'ts', default k)","s(sst)",0.87,4.11,0.0255101,0.285,29.2,35.45
+"Humpback whale","regularized (k = 4, select = TRUE)","s(bathy)",0.9,7.52,0.00315118,0.285,29,35.27
+"Humpback whale","regularized (k = 4, select = TRUE)","s(sst)",0.85,4.1,0.0252329,0.285,29,35.27
+"Risso's dolphin","original (bs = 'ts', default k)","s(lon)",0.81,3.42,0.0378347,0.165,22.9,32.73
+"Risso's dolphin","original (bs = 'ts', default k)","s(slope)",0.79,2.9,0.052973,0.165,22.9,32.73
+"Risso's dolphin","regularized (k = 4, select = TRUE)","s(lon)",0.76,2.64,0.0583023,0.172,26.1,33.03
+"Risso's dolphin","regularized (k = 4, select = TRUE)","s(slope)",1.29,3.29,0.074059,0.172,26.1,33.03

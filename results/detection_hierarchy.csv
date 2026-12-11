@@ -1,0 +1,13 @@
+"species","level","estimate","lower95","upper95","depth_effect","depth_effect_dAIC"
+"Pacific white-sided dolphin","PCR replicate (p)",0.282,0.157,0.454,"retained",6.7
+"Pacific white-sided dolphin","Water sample, 0 m (θ)",0.756,0.318,0.955,"retained",6.7
+"Pacific white-sided dolphin","Water sample, 50 m (θ)",0.158,0.029,0.542,"retained",6.7
+"Pacific white-sided dolphin","Station: 2 samples x 3 PCR (p*)",0.529,0.254,0.743,"retained",6.7
+"Humpback whale","PCR replicate (p)",0.52,0.342,0.689,"not supported",-0.7
+"Humpback whale","Water sample, 0 m (θ)",0.428,0.177,0.724,"not supported",-0.7
+"Humpback whale","Water sample, 50 m (θ)",0.428,0.177,0.724,"not supported",-0.7
+"Humpback whale","Station: 2 samples x 3 PCR (p*)",0.616,0.285,0.871,"not supported",-0.7
+"Risso's dolphin","PCR replicate (p)",0.318,0.154,0.543,"not supported",-1.9
+"Risso's dolphin","Water sample, 0 m (θ)",0.442,0.09,0.861,"not supported",-1.9
+"Risso's dolphin","Water sample, 50 m (θ)",0.442,0.09,0.861,"not supported",-1.9
+"Risso's dolphin","Station: 2 samples x 3 PCR (p*)",0.513,0.126,0.837,"not supported",-1.9

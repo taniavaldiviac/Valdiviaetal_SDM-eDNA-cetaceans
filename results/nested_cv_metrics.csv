@@ -1,0 +1,25 @@
+"species","metric","median","lower95","upper95","median_fixed_terms"
+"Pacific white-sided dolphin","auc",0.852,0.689,0.903,0.898
+"Pacific white-sided dolphin","brier",0.141,0.109,0.204,0.118
+"Pacific white-sided dolphin","accuracy",0.814,0.721,0.86,0.837
+"Pacific white-sided dolphin","sensitivity",0.7,0.5,0.9,0.8
+"Pacific white-sided dolphin","specificity",0.848,0.758,0.909,0.848
+"Pacific white-sided dolphin","tss",0.548,0.302,0.734,0.679
+"Pacific white-sided dolphin","kappa",0.513,0.287,0.657,0.61
+"Pacific white-sided dolphin","failed_stations",0,0,0,0
+"Humpback whale","auc",0.627,0.446,0.812,0.782
+"Humpback whale","brier",0.174,0.132,0.256,0.128
+"Humpback whale","accuracy",0.674,0.546,0.814,0.814
+"Humpback whale","sensitivity",0.5,0.25,0.75,0.625
+"Humpback whale","specificity",0.743,0.556,0.857,0.857
+"Humpback whale","tss",0.191,-0.088,0.502,0.511
+"Humpback whale","kappa",0.147,-0.063,0.44,0.443
+"Humpback whale","failed_stations",0,0,0,0
+"Risso's dolphin","auc",0.572,0.435,0.651,0.631
+"Risso's dolphin","brier",0.146,0.125,0.226,0.133
+"Risso's dolphin","accuracy",0.698,0.581,0.767,0.721
+"Risso's dolphin","sensitivity",0.333,0.167,0.587,0.333
+"Risso's dolphin","specificity",0.757,0.607,0.838,0.757
+"Risso's dolphin","tss",0.09,-0.104,0.311,0.173
+"Risso's dolphin","kappa",0.067,-0.077,0.243,0.13
+"Risso's dolphin","failed_stations",0,0,0,0

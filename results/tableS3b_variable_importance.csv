@@ -1,0 +1,4 @@
+"species","lat","lon","bathy","slope","dist_shore","sst","models_dAIC_lt2","weight_best"
+"Pacific white-sided dolphin",0.16,0.63,0.15,0,0.7,0.32,15,0.09
+"Humpback whale",0,0,0.8,0.21,0.01,0.8,4,0.19
+"Risso's dolphin",0.01,0.44,0.09,0.57,0.46,0.08,15,0.06

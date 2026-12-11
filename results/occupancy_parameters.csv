@@ -1,0 +1,17 @@
+"species","parameter","estimate_logit","se","lower95","upper95"
+"Pacific white-sided dolphin","psi_intercept",-2.004,1.058,-4.078,0.069
+"Pacific white-sided dolphin","psi_dist_shore",3.003,1.733,-0.394,6.4
+"Pacific white-sided dolphin","psi_lon",-0.987,0.845,-2.644,0.67
+"Pacific white-sided dolphin","theta_intercept",1.131,0.962,-0.754,3.016
+"Pacific white-sided dolphin","theta_depth50",-2.807,1.143,-5.047,-0.567
+"Pacific white-sided dolphin","p_intercept",-0.932,0.381,-1.678,-0.186
+"Humpback whale","psi_intercept",-1.324,0.724,-2.744,0.095
+"Humpback whale","psi_bathy",2.158,0.886,0.421,3.895
+"Humpback whale","psi_sst",1.588,0.867,-0.111,3.287
+"Humpback whale","theta_intercept",-0.29,0.64,-1.545,0.965
+"Humpback whale","p_intercept",0.078,0.367,-0.642,0.798
+"Risso's dolphin","psi_intercept",-1.55,0.95,-3.412,0.313
+"Risso's dolphin","psi_lon",-1.154,0.831,-2.784,0.475
+"Risso's dolphin","psi_slope",1.187,0.799,-0.379,2.753
+"Risso's dolphin","theta_intercept",-0.232,1.047,-2.283,1.82
+"Risso's dolphin","p_intercept",-0.762,0.48,-1.702,0.179

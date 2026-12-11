@@ -1,0 +1,4 @@
+"species","stations_detected","surface_only","m50_only","both_depths","positive_samples","mean_prop_reps_positive","samples_1_rep","samples_2plus_reps"
+"Pacific white-sided dolphin",10,9,1,0,10,0.38,6,4
+"Humpback whale",8,2,5,1,9,0.57,2,7
+"Risso's dolphin",6,3,2,1,7,0.43,5,2

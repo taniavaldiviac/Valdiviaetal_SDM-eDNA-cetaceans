@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Code and data for: Modeling cetacean habitat associations from environmental DNA collected on a systematic fisheries survey: a proof of concept from the Washington State coast"
+license: CC0-1.0
+authors:
+  - family-names: Valdivia-Carrillo
+    given-names: Tania
+  - family-names: Shaffer
+    given-names: Megan
+  - family-names: Parsons
+    given-names: Kim
+  - family-names: Im
+    given-names: Ally
+  - family-names: Shelton
+    given-names: Andrew
+  - family-names: Jacobson
+    given-names: Eiren K.
+  - family-names: Wells
+    given-names: Abigail
+  - family-names: Ramón-Laca
+    given-names: Ana
+  - family-names: Nichols
+    given-names: Krista M.
+  - family-names: Kelly
+    given-names: Ryan P.
+  - family-names: Van Cise
+    given-names: Amy
+preferred-citation:
+  type: article
+  title: "Modeling cetacean habitat associations from environmental DNA collected on a systematic fisheries survey: a proof of concept from the Washington State coast"
+  authors:
+    - family-names: Valdivia-Carrillo
+      given-names: Tania
+    - family-names: Shaffer
+      given-names: Megan
+    - family-names: Parsons
+      given-names: Kim
+    - family-names: Im
+      given-names: Ally
+    - family-names: Shelton
+      given-names: Andrew
+    - family-names: Jacobson
+      given-names: Eiren K.
+    - family-names: Wells
+      given-names: Abigail
+    - family-names: Ramón-Laca
+      given-names: Ana
+    - family-names: Nichols
+      given-names: Krista M.
+    - family-names: Kelly
+      given-names: Ryan P.
+    - family-names: Van Cise
+      given-names: Amy
+  journal: "Environmental DNA"
+  status: submitted
+  year: 2026

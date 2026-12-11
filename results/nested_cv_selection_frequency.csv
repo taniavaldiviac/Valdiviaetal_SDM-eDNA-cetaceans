@@ -1,0 +1,72 @@
+"species","model","folds","percent","full_data_best"
+"Pacific white-sided dolphin","lon + dist_shore",139,27.8,TRUE
+"Pacific white-sided dolphin","dist_shore + sst",77,15.4,FALSE
+"Pacific white-sided dolphin","lon + bathy",70,14,FALSE
+"Pacific white-sided dolphin","slope + dist_shore",56,11.2,FALSE
+"Pacific white-sided dolphin","lat + dist_shore + sst",32,6.4,FALSE
+"Pacific white-sided dolphin","lat + bathy + slope",17,3.4,FALSE
+"Pacific white-sided dolphin","slope + dist_shore + sst",17,3.4,FALSE
+"Pacific white-sided dolphin","lat + slope + dist_shore",16,3.2,FALSE
+"Pacific white-sided dolphin","lat + dist_shore",14,2.8,FALSE
+"Pacific white-sided dolphin","lon + bathy + slope",12,2.4,FALSE
+"Pacific white-sided dolphin","lon + slope + dist_shore",10,2,FALSE
+"Pacific white-sided dolphin","lon + dist_shore + sst",7,1.4,FALSE
+"Pacific white-sided dolphin","lat + lon",6,1.2,FALSE
+"Pacific white-sided dolphin","lat + lon + dist_shore",6,1.2,FALSE
+"Pacific white-sided dolphin","lat + lon + bathy",4,0.8,FALSE
+"Pacific white-sided dolphin","lon + bathy + sst",4,0.8,FALSE
+"Pacific white-sided dolphin","bathy + slope",3,0.6,FALSE
+"Pacific white-sided dolphin","lat + bathy",2,0.4,FALSE
+"Pacific white-sided dolphin","lon + sst",2,0.4,FALSE
+"Pacific white-sided dolphin","bathy + slope + sst",2,0.4,FALSE
+"Pacific white-sided dolphin","bathy + sst",1,0.2,FALSE
+"Pacific white-sided dolphin","lat + lon + slope",1,0.2,FALSE
+"Pacific white-sided dolphin","lat + lon + sst",1,0.2,FALSE
+"Pacific white-sided dolphin","lat + bathy + sst",1,0.2,FALSE
+"Humpback whale","bathy + sst",205,41,TRUE
+"Humpback whale","lon + bathy + sst",76,15.2,FALSE
+"Humpback whale","lat + dist_shore + sst",61,12.2,FALSE
+"Humpback whale","lat + lon + dist_shore",33,6.6,FALSE
+"Humpback whale","lat + lon + sst",31,6.2,FALSE
+"Humpback whale","slope + dist_shore + sst",15,3,FALSE
+"Humpback whale","slope + dist_shore",13,2.6,FALSE
+"Humpback whale","bathy + slope + sst",11,2.2,FALSE
+"Humpback whale","lat + lon + bathy",9,1.8,FALSE
+"Humpback whale","lat + dist_shore",6,1.2,FALSE
+"Humpback whale","lon + slope + sst",6,1.2,FALSE
+"Humpback whale","slope + sst",5,1,FALSE
+"Humpback whale","lat + bathy + sst",5,1,FALSE
+"Humpback whale","lat + slope + dist_shore",5,1,FALSE
+"Humpback whale","lon + slope + dist_shore",5,1,FALSE
+"Humpback whale","lat + sst",3,0.6,FALSE
+"Humpback whale","lon + bathy + slope",3,0.6,FALSE
+"Humpback whale","lat + lon + slope",2,0.4,FALSE
+"Humpback whale","lat + bathy + slope",2,0.4,FALSE
+"Humpback whale","lat + slope + sst",2,0.4,FALSE
+"Humpback whale","lat + bathy",1,0.2,FALSE
+"Humpback whale","lon + slope",1,0.2,FALSE
+"Risso's dolphin","lon + slope",134,26.8,TRUE
+"Risso's dolphin","slope + dist_shore",63,12.6,FALSE
+"Risso's dolphin","lat + slope",59,11.8,FALSE
+"Risso's dolphin","lon + slope + dist_shore",39,7.8,FALSE
+"Risso's dolphin","lat + slope + dist_shore",31,6.2,FALSE
+"Risso's dolphin","dist_shore + sst",29,5.8,FALSE
+"Risso's dolphin","slope + dist_shore + sst",26,5.2,FALSE
+"Risso's dolphin","lat + lon + slope",25,5,FALSE
+"Risso's dolphin","lon + bathy + slope",25,5,FALSE
+"Risso's dolphin","lat + dist_shore + sst",14,2.8,FALSE
+"Risso's dolphin","slope + sst",8,1.6,FALSE
+"Risso's dolphin","lat + bathy + slope",6,1.2,FALSE
+"Risso's dolphin","lat + slope + sst",6,1.2,FALSE
+"Risso's dolphin","lon + dist_shore + sst",6,1.2,FALSE
+"Risso's dolphin","lon + dist_shore",5,1,FALSE
+"Risso's dolphin","bathy + slope + sst",5,1,FALSE
+"Risso's dolphin","lat + bathy + sst",4,0.8,FALSE
+"Risso's dolphin","lon + slope + sst",4,0.8,FALSE
+"Risso's dolphin","lat + bathy",2,0.4,FALSE
+"Risso's dolphin","lat + dist_shore",2,0.4,FALSE
+"Risso's dolphin","bathy + slope",2,0.4,FALSE
+"Risso's dolphin","lat + lon + dist_shore",2,0.4,FALSE
+"Risso's dolphin","lat + lon",1,0.2,FALSE
+"Risso's dolphin","lon + bathy",1,0.2,FALSE
+"Risso's dolphin","bathy + sst",1,0.2,FALSE

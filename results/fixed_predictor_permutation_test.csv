@@ -1,0 +1,4 @@
+"species","observed_auc","null_median","null_upper95","p_value","p_is_minimum","n_permutations"
+"Pacific white-sided dolphin",0.898,0.444,0.669,0.005,TRUE,199
+"Humpback whale",0.782,0.414,0.684,0.015,FALSE,199
+"Risso's dolphin",0.631,0.423,0.717,0.14,FALSE,199
